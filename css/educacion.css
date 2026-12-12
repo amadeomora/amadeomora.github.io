@@ -1,7 +1,6 @@
 @import url('root.css');
 
 :root {
-    --bg-color: rgb(30, 158, 84)
     --border-color: navy;
     --code-color: black;
     --link-color: navy;
@@ -15,7 +14,6 @@
 }
 
 body {
-    background-color: var(--bg-color);
     margin: 0 auto;
     max-width: var(--max-width);
 }
